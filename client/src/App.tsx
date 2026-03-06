@@ -24,6 +24,7 @@ import FlagsAlerts from "./pages/FlagsAlerts";
 import SettingsPage from "./pages/SettingsPage";
 import GapAnalyzer from "./pages/GapAnalyzer";
 import DeploymentEngine from "./pages/DeploymentEngine";
+import VirtualBundleCreator from "./pages/VirtualBundleCreator";
 
 function Router() {
   return (
@@ -46,6 +47,7 @@ function Router() {
       <Route path={"/alliance"} component={DataAlliance} />
       <Route path={"/gaps"} component={GapAnalyzer} />
       <Route path={"/deploy"} component={DeploymentEngine} />
+      <Route path={"/bundles"} component={VirtualBundleCreator} />
       <Route path={"/settings"} component={SettingsPage} />
       <Route path={"/404"} component={NotFound} />
       <Route component={NotFound} />

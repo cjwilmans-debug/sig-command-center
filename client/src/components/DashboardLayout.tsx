@@ -11,7 +11,7 @@ import {
   ChevronLeft, ChevronRight, Activity, Zap, Shield, Eye,
   MessageSquare, Bell, Search, Settings, Menu, Building2,
   Mail, CalendarDays, Ear, FolderOpen, AlertOctagon, ChevronDown,
-  CheckSquare, Crosshair, Rocket
+  CheckSquare, Crosshair, Rocket, Layers
 } from 'lucide-react';
 import { systemHealth, signals } from '@/lib/mockData';
 import { useBrand } from '@/contexts/BrandContext';
@@ -34,6 +34,7 @@ const navSections = [
     items: [
       { path: '/gaps', label: 'Gap Analyzer', icon: Crosshair },
       { path: '/deploy', label: 'Deployment Engine', icon: Rocket },
+      { path: '/bundles', label: 'Virtual Bundle Creator', icon: Layers },
     ]
   },
   {
